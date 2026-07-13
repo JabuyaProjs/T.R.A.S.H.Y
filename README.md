@@ -1,2 +1,4 @@
-# T.R.A.S.H.Y
-An automatic Dustbin That Opens Itself Upon hand detection. Uses An Arduino UNO R3,HC-SR05 ultrasonic sensor, and a SERVO motor to Open the dustbin
+# Automatic Smart Dustbin
+Connections:
+HC-SR04: VCC->5V GND->GND TRIG->D9 ECHO->D10
+SG90: Signal->D3 Red->5V Brown->GND
